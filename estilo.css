@@ -1,0 +1,77 @@
+body{ /*body es el borde de la página*/
+    font-family: Arial, Helvetica, sans-serif; /*tipo de letra*/
+    background-color: burlywood; /*es el color de fondo*/
+}
+#contendor{
+    border: 4px solid brown; /*para poner un borde en el cuadro y no se vea desordenado*/
+    margin: 30px; /*cambia el tamaño del margen*/
+    padding: 25px; /* cambia el espacio entre los contenidos*/
+    background-color: green; /* sirve para definir el color de fondo de un elemento HTML*/
+}
+header{ /*sirve principalmente para estructurar la parte superior de una página web, albergando el logo, menú de navegación y búsqueda*/
+    border: 3px solid orange; /* sirve para dibujar una línea de contorno*/
+    background-color: blanchedalmond; /*Permite cambiar el aspecto visual de componentes como divs, encabezados o el cuerpo del sitio*/
+    padding: 20px; /*establece el área de relleno en los cuatro lados de un elemento a la vez*/
+    margin-bottom: 20px; /*establece el margen inferior de un elemento especificando una longitud o un porcentaje*/
+    text-align: center; /* establecer un texto en el centro*/
+}
+nav{ /*epresenta una sección de una página cuyo propósito es proporcionar enlaces de navegación*/
+    border: 3px solid sienna; /*sirve para definir secciones de navegación semánticas*/
+    background-color: rgb(215, 216, 163); /*define el color de fondo de un elemento*/
+    padding: 15px; /*Define un color sólido en el elemento*/
+    margin-bottom: 20px;/* Un valor positivo lo coloca más lejos de sus vecinos, mientras que un valor negativo lo coloca más cerca*/
+    display: flex; /*Centra elementos vertical u horizontalmente sin necesidad de márgenes complejos.*/
+    justify-content: space-around; /*alinear elementos a lo largo del eje principal dentro de un contenedor*/
+}
+nav a{ /*Indica que el contenido es un bloque de enlaces de navegación*/
+    text-decoration: none; /*sirve para añadir o eliminar líneas decorativas en el texto, como subrayados*/
+    color: darkred; /* sirve para poner color al texto*/
+    font-weight: bold; /*sirve para definir el grosor o peso de la fuente de un texto*/
+}
+
+.tarjetas{ /*sirven como contenedores de interfaz de usuario para mostrar información estructurada*/
+    border: 3px solid gainsboro; /*para dibujar un borde alrededor de un elemento HTML*/
+    background-color: palevioletred; /*define un color
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.card{
+    border: 3px solid skyblue;
+    background-color: beige;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    width: 30%;
+}
+
+.info{
+    border: 10px solid rgb(175, 112, 112);
+    background-color: azure;
+    padding: 20px;
+    margin-bottom: 20px;
+
+}
+footer{
+    border: 4px solid sandybrown;
+    background-color: salmon;
+    padding: 20px;
+    text-align: center;
+}
+
+@media(max-width:768px){
+    .tarjetas{
+         flex-direction: column;
+        align-items: center;
+    }
+    .card{
+        width: 90%;
+    }
+    nav{
+        flex-direction: column;
+        align-items: center;
+    }
+}
